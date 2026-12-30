@@ -1,0 +1,1387 @@
+{
+  "base": "http://localhost:3001",
+  "checkedAt": "2026-12-21T05:49:16.225Z",
+  "totalChecks": 95,
+  "overflowCount": 0,
+  "consoleErrorCount": 55,
+  "reloadPersistence": [
+    "1440: STILL_AUTHED",
+    "1280: STILL_AUTHED",
+    "768: STILL_AUTHED",
+    "390: STILL_AUTHED",
+    "360: STILL_AUTHED"
+  ],
+  "distinct401Urls": [
+    "/api/auth/session"
+  ],
+  "overflows": [],
+  "errored": [
+    {
+      "at": "/purchase-orders @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/parts @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/amc @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/claims @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance-config @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/reports @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/jobs @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/admin @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/hr @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/integrations @ 1440",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/purchase-orders @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/parts @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/amc @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/claims @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance-config @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/reports @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/jobs @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/admin @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/hr @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/integrations @ 1280",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/purchase-orders @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/parts @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/amc @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/claims @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance-config @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/reports @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/jobs @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/admin @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/hr @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/integrations @ 768",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/purchase-orders @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/parts @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/amc @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/claims @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance-config @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/reports @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/jobs @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/admin @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/hr @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/integrations @ 390",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/purchase-orders @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/parts @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/amc @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/claims @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/finance-config @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/reports @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/jobs @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/admin @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/hr @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    },
+    {
+      "at": "/integrations @ 360",
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "status": "ok"
+    }
+  ],
+  "results": [
+    {
+      "viewport": "1440",
+      "route": "(reload /dashboard)",
+      "overflow": false,
+      "reloadPersistence": "STILL_AUTHED",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/dashboard",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/complaints",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/complaints/new",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/customers",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/technicians",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/inventory",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/challans",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/purchase-orders",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/parts",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/amc",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/claims",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/finance",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/finance-config",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/reports",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/jobs",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/admin",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/hr",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1440",
+      "route": "/integrations",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "(reload /dashboard)",
+      "overflow": false,
+      "reloadPersistence": "STILL_AUTHED",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/dashboard",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/complaints",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/complaints/new",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/customers",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/technicians",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/inventory",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/challans",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/purchase-orders",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/parts",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/amc",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/claims",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/finance",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/finance-config",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/reports",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/jobs",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/admin",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/hr",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "1280",
+      "route": "/integrations",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "(reload /dashboard)",
+      "overflow": false,
+      "reloadPersistence": "STILL_AUTHED",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/dashboard",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/complaints",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/complaints/new",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/customers",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/technicians",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/inventory",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/challans",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/purchase-orders",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/parts",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/amc",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/claims",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/finance",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/finance-config",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/reports",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/jobs",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/admin",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/hr",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "768",
+      "route": "/integrations",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "(reload /dashboard)",
+      "overflow": false,
+      "reloadPersistence": "STILL_AUTHED",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/dashboard",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/complaints",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/complaints/new",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/customers",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/technicians",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/inventory",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/challans",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/purchase-orders",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/parts",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/amc",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/claims",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/finance",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/finance-config",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/reports",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/jobs",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/admin",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/hr",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "390",
+      "route": "/integrations",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "(reload /dashboard)",
+      "overflow": false,
+      "reloadPersistence": "STILL_AUTHED",
+      "errors": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/dashboard",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/complaints",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/complaints/new",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/customers",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/technicians",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/inventory",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/challans",
+      "overflow": false,
+      "errors": [],
+      "http401": [],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/purchase-orders",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/parts",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/amc",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/claims",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/finance",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/finance-config",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/reports",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/jobs",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/admin",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/hr",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    },
+    {
+      "viewport": "360",
+      "route": "/integrations",
+      "overflow": false,
+      "errors": [
+        "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+      ],
+      "http401": [
+        "/api/auth/session"
+      ],
+      "status": "ok"
+    }
+  ]
+}

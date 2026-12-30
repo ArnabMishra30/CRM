@@ -1,0 +1,172 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   SOMS DESIGN TOKENS
+   Single source of truth for color, elevation and focus. Colors are declared
+   as space-separated RGB channels so Tailwind can apply opacity modifiers.
+   Light, premium-neumorphic enterprise theme: soft neutral base, white/softly
+   tinted raised surfaces, deep slate ink, one indigo primary accent.
+   ========================================================================== */
+:root {
+  /* Structural surfaces */
+  --c-bg: 230 234 242;              /* app background  #e6eaf2 */
+  --c-surface: 238 241 247;         /* raised card     #eef1f7 */
+  --c-surface-raised: 243 245 250;  /* elevated card   #f3f5fa */
+  --c-surface-sunken: 223 228 238;  /* inset well      #dfe4ee */
+  --c-border: 209 216 228;          /* hairline border #d1d8e4 */
+
+  /* Ink */
+  --c-ink: 30 41 59;                /* slate-800 */
+  --c-ink-muted: 71 85 105;         /* slate-600 */
+  --c-ink-subtle: 128 139 158;      /* slate-400/500 blend */
+  --c-ink-inverse: 248 250 252;     /* near-white on dark */
+
+  /* Primary accent (indigo) */
+  --c-primary: 79 70 229;           /* indigo-600 */
+  --c-primary-hover: 67 56 202;     /* indigo-700 */
+  --c-primary-soft: 224 231 255;    /* indigo-100 */
+  --c-primary-ink: 55 48 163;       /* indigo-800 (text on soft) */
+
+  /* Semantic */
+  --c-success: 22 163 74;
+  --c-success-soft: 220 252 231;
+  --c-success-ink: 21 128 61;
+  --c-warning: 217 119 6;
+  --c-warning-soft: 254 243 199;
+  --c-warning-ink: 180 83 9;
+  --c-danger: 220 38 38;
+  --c-danger-soft: 254 226 226;
+  --c-danger-ink: 185 28 28;
+  --c-info: 2 132 199;
+  --c-info-soft: 224 242 254;
+  --c-info-ink: 3 105 161;
+
+  /* Focus ring */
+  --c-ring: 79 70 229;
+
+  /* Neumorphic shadow channels */
+  --c-shadow-dark: 163 177 198;     /* #a3b1c6 */
+  --c-shadow-light: 255 255 255;    /* #ffffff */
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  color-scheme: light;
+}
+
+@layer base {
+  * {
+    border-color: rgb(var(--c-border));
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    background-color: rgb(var(--c-bg));
+    color: rgb(var(--c-ink));
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+    line-height: 1.4rem;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: rgb(var(--c-ink));
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  /* Accessible keyboard focus everywhere by default; components may override
+     with a token-based ring, but a visible focus indicator is never removed. */
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-ring));
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background-color: rgb(var(--c-primary) / 0.22);
+  }
+
+  /* Softly styled scrollbars that fit the neutral theme. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgb(var(--c-ink-subtle) / 0.5) transparent;
+  }
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  *::-webkit-scrollbar-thumb {
+    background-color: rgb(var(--c-ink-subtle) / 0.45);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: rgb(var(--c-ink-subtle) / 0.7);
+  }
+}
+
+@layer components {
+  /* Reusable neumorphic primitives. Components compose these with Tailwind. */
+  .neu-raised {
+    background-color: rgb(var(--c-surface));
+    box-shadow:
+      6px 6px 14px rgb(var(--c-shadow-dark) / 0.45),
+      -6px -6px 14px rgb(var(--c-shadow-light) / 0.9);
+  }
+  .neu-inset {
+    background-color: rgb(var(--c-surface-sunken));
+    box-shadow:
+      inset 3px 3px 7px rgb(var(--c-shadow-dark) / 0.5),
+      inset -3px -3px 7px rgb(var(--c-shadow-light) / 0.9);
+  }
+}
+
+@layer utilities {
+  /* Standardized token-based focus ring for interactive components. */
+  .focus-ring {
+    outline: none;
+  }
+  .focus-ring:focus-visible {
+    outline: none;
+    box-shadow:
+      0 0 0 2px rgb(var(--c-surface)),
+      0 0 0 4px rgb(var(--c-ring) / 0.65);
+  }
+
+  /* Skeleton shimmer overlay. */
+  .shimmer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgb(var(--c-shadow-light) / 0.6),
+      transparent
+    );
+    animation: shimmer 1.6s infinite;
+  }
+}
+
+/* Respect users who prefer reduced motion. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
